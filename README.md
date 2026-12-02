@@ -67,7 +67,7 @@ Each component lives in its own folder with separate `*.styles.ts` and `*.test.t
 ### Installation
 
 ```bash
-git clone https://github.com/AmarHumackic/FPLStats.git
+git clone https://github.com/AmarHumackic/fpl-stats-mobile.git
 cd FPLStats
 npm install
 
